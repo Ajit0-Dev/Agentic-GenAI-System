@@ -1,0 +1,5 @@
+.env
+chatbot.db
+__pycache__/
+*.pyc
+.streamlit/
